@@ -1,7 +1,7 @@
-#Eventos segmentados
+# Eventos segmentados
 Los eventos segmentados en el período del 15 de diciembre al 31 de diciembre se encuentran en el archivo .csv
 
-`https://github.com/PeterArgueta/Tesis_Licenciatura_en_Fisica_USAC/blob/master/STG8.csv`
+[Eventos.csv](https://github.com/PeterArgueta/Tesis_Licenciatura_en_Fisica_USAC/blob/master/STG8.csv)
 
 Estos se pueden visualizar facilmente con Swarm.
 

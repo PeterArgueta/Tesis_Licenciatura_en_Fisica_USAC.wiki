@@ -1,5 +1,12 @@
+#Eventos segmentados
+Los eventos segmentados en el período del 15 de diciembre al 31 de diciembre se encuentran en el archivo .csv
+
+`https://github.com/PeterArgueta/Tesis_Licenciatura_en_Fisica_USAC/blob/master/STG8.csv`
+
+Estos se pueden visualizar facilmente con Swarm.
+
 # Resultados STA/LTA
-Resultados obtenidos al implementar el algoritmo STA/LTA la activdad del volcán Santiaguito, en el periodo de 15 de diciembre al 31 de diciembre. 
+Resultados obtenidos al implementar el algoritmo STA/LTA la activdad del volcán Santiaguito.
 
 ![]( https://github.com/PeterArgueta/Tesis_Licenciatura_en_Fisica_USAC/blob/master/Figure_1.png)
 ![]( https://github.com/PeterArgueta/Tesis_Licenciatura_en_Fisica_USAC/blob/master/Figure_2.png)

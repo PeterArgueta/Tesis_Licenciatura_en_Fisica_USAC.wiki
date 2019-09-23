@@ -20,3 +20,8 @@ Los resultados son:
 * STA=12s
 * LTA=40s
 
+# Resultados REDPy
+
+El archivo .csv de los resultados de REDPy indica donde se detectó un evento y a que familia pertenece. 
+
+[ResultadosREDPy.csv](https://github.com/PeterArgueta/Tesis_Licenciatura_en_Fisica_USAC/blob/master/swarm.csv)

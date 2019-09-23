@@ -26,9 +26,28 @@ El archivo .csv de los resultados de REDPy indica donde se detectó un evento y 
 
 [ResultadosREDPy.csv](https://github.com/PeterArgueta/Tesis_Licenciatura_en_Fisica_USAC/blob/master/swarm.csv)
 
-
 # Boletines vulcanológicos 
 
 ## Mes de Julio 
 
 [Julio.zip](https://github.com/PeterArgueta/Tesis_Licenciatura_en_Fisica_USAC/blob/master/julio.zip)
+
+## Mes de Agosto
+
+[Agosto.zip](https://github.com/PeterArgueta/Tesis_Licenciatura_en_Fisica_USAC/blob/master/agosto.zip)
+
+## Mes de Septiembre
+
+[Septiembre.zip](https://github.com/PeterArgueta/Tesis_Licenciatura_en_Fisica_USAC/blob/master/septiembre.zip)
+
+## Mes de Octubre
+
+[Octubre.zip](https://github.com/PeterArgueta/Tesis_Licenciatura_en_Fisica_USAC/blob/master/octubre.zip)
+
+## Mes de Noviembre
+
+[Noviembre.zip](https://github.com/PeterArgueta/Tesis_Licenciatura_en_Fisica_USAC/blob/master/noviembre.zip)
+
+## Mes de Diciembre
+
+[Diciembre.zip](https://github.com/PeterArgueta/Tesis_Licenciatura_en_Fisica_USAC/blob/master/diciembre.zip)

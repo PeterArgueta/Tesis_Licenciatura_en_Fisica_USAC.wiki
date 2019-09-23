@@ -25,3 +25,10 @@ Los resultados son:
 El archivo .csv de los resultados de REDPy indica donde se detectó un evento y a que familia pertenece. 
 
 [ResultadosREDPy.csv](https://github.com/PeterArgueta/Tesis_Licenciatura_en_Fisica_USAC/blob/master/swarm.csv)
+
+
+# Boletines vulcanológicos 
+
+## Mes de Julio 
+
+[Julio.zip](https://github.com/PeterArgueta/Tesis_Licenciatura_en_Fisica_USAC/blob/master/julio.zip)
